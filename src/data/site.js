@@ -67,7 +67,7 @@ export const PHOTO_CREDIT = {
 export const PHOTOS = [
   { file: 'band-live',       layout: 'big',     pos: 'center 60%', alt: 'Підґарлє на сцені в повному складі, червоне світло' },
   { file: 'drums-red',       layout: 'tall',    pos: 'center',     alt: 'Барабанщик за установкою' },
-  { file: 'vocal-closeup',   layout: 'wide',    pos: 'center 40%', alt: 'Вокаліст біля мікрофона, крупний план' },
+  { file: 'vocal-closeup',   layout: 'wide',    pos: 'center 15%', alt: 'Вокаліст із гітарою біля мікрофона, позаду гурт' },
   { file: 'bass-and-guitar', layout: 'wide',    pos: 'center 45%', alt: 'Бас і гітара грають пліч-о-пліч' },
   { file: 'vocal-horns',     layout: 'feature', pos: 'center',     alt: 'Вокаліст показує «козу» перед мікрофоном' },
   { file: 'dancer-robe',     layout: 'tall',    pos: 'center',     alt: 'Чоловік у шовковому халаті танцює біля сцени' },
