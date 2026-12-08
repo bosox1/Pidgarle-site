@@ -1,0 +1,53 @@
+<!-- ============================================================
+     ПІДГАРЛЄ — SEO-блок для <head> у index.html
+     Заміни ним старі favicon / OG / Twitter теги.
+     Усі файли лежать у public/ → у збірці вони в корені сайту.
+     ============================================================ -->
+
+<!-- Базове -->
+<title>Підгарлє — пост-панк гурт з Івано-Франківська</title>
+<meta name="description" content="Підгарлє (Pidgarle) — пост-панк, колд-вейв і диско-панк з Івано-Франківська. Музика, концерти, букінг." />
+<link rel="canonical" href="https://pidgarle.band/" />
+<meta name="theme-color" content="#0b0606" />
+
+<!-- Іконки -->
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+
+<!-- Open Graph (Facebook, Telegram, Viber, LinkedIn) -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Підгарлє" />
+<meta property="og:locale" content="uk_UA" />
+<meta property="og:url" content="https://pidgarle.band/" />
+<meta property="og:title" content="Підгарлє — пост-панк з Івано-Франківська" />
+<meta property="og:description" content="Пост-панк, колд-вейв і диско-панк. Музика, концерти, букінг." />
+<meta property="og:image" content="https://pidgarle.band/og-image.jpg?v=2" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Логотип Підгарлє: червоне фото підборіддя з написом PIDGARLE" />
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Підгарлє — пост-панк з Івано-Франківська" />
+<meta name="twitter:description" content="Пост-панк, колд-вейв і диско-панк. Музика, концерти, букінг." />
+<meta name="twitter:image" content="https://pidgarle.band/og-image.jpg?v=2" />
+
+<!-- Schema.org — у твоєму наявному MusicGroup досить оновити logo та image -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "name": "Підгарлє",
+  "alternateName": "Pidgarle",
+  "url": "https://pidgarle.band/",
+  "logo": "https://pidgarle.band/icon-512.png",
+  "image": "https://pidgarle.band/og-image.jpg",
+  "genre": ["Post-punk", "Cold wave", "Disco punk"],
+  "foundingLocation": {
+    "@type": "Place",
+    "name": "Івано-Франківськ, Україна"
+  }
+}
+</script>
