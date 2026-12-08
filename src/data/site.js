@@ -55,13 +55,26 @@ export const SOCIALS = {
   email:     'pidgarle@gmail.com',
 }
 
-// Слоган-маніфест (блок між Marquee і About)
-export const MANIFESTO = {
-  subject: 'Підґарлє',
-  lines: [
-    { lead: 'не',   text: 'худне,' },
-    { lead: 'не',   text: 'продається' },
-    { lead: 'і не', text: 'просить' },
-  ],
-  finale: 'дозволу.',
+// Фотогалерея (блок між Marquee і About)
+// Файли лежать у public/photos/: <file>-800.webp (сітка) і <file>-1600.webp (на весь екран)
+// layout: 'big' (3×2) | 'feature' (2×2) | 'wide' (2×1) | 'tall' (1×2) | 'cell' (1×1) — на десктопі, колонок 4
+// pos: куди «дивиться» кадр, якщо його обрізає сітка (CSS object-position)
+export const PHOTO_CREDIT = {
+  handle: '@d_petryna_ph',
+  url:    'https://www.instagram.com/d_petryna_ph/',
 }
+
+export const PHOTOS = [
+  { file: 'band-live',       layout: 'big',     pos: 'center 60%', alt: 'Підґарлє на сцені в повному складі, червоне світло' },
+  { file: 'drums-red',       layout: 'tall',    pos: 'center',     alt: 'Барабанщик за установкою' },
+  { file: 'vocal-closeup',   layout: 'wide',    pos: 'center 40%', alt: 'Вокаліст біля мікрофона, крупний план' },
+  { file: 'bass-and-guitar', layout: 'wide',    pos: 'center 45%', alt: 'Бас і гітара грають пліч-о-пліч' },
+  { file: 'vocal-horns',     layout: 'feature', pos: 'center',     alt: 'Вокаліст показує «козу» перед мікрофоном' },
+  { file: 'dancer-robe',     layout: 'tall',    pos: 'center',     alt: 'Чоловік у шовковому халаті танцює біля сцени' },
+  { file: 'synth-vocal',     layout: 'cell',    pos: '55% center', alt: 'Клавішник співає за синтезаторами' },
+  { file: 'drums-motion',    layout: 'cell',    pos: 'center 30%', alt: 'Барабанщик, палички в русі' },
+  { file: 'bass-closeup',    layout: 'wide',    pos: 'center 35%', alt: 'Басист біля мікрофона' },
+  { file: 'toast',           layout: 'wide',    pos: 'center 35%', alt: 'Тост із пляшкою під час виступу' },
+  { file: 'synths-wide',     layout: 'wide',    pos: 'center 45%', alt: 'Клавішник за синтезаторами Korg' },
+  { file: 'synths-bokeh',    layout: 'wide',    pos: 'center 35%', alt: 'Клавішник за інструментами, розмитий мікрофон на передньому плані' },
+]

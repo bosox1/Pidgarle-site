@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 
 const links = [
   { href: '#about',   label: 'Гурт' },
+  { href: '#photos',  label: 'Фото' },
   { href: '#members', label: 'Склад' },
   { href: '#shows',   label: 'Концерти' },
   { href: '#music',   label: 'Музика' },

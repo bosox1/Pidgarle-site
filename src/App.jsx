@@ -2,7 +2,7 @@ import { useEffect } from 'react'
 import Nav     from './components/Nav'
 import Hero    from './components/Hero'
 import Marquee from './components/Marquee'
-import Manifesto from './components/Manifesto'
+import Gallery from './components/Gallery'
 import About   from './components/About'
 import Members from './components/Members'
 import Shows   from './components/Shows'
@@ -20,7 +20,7 @@ export default function App() {
       <main>
         <Hero />
         <Marquee />
-        <Manifesto />
+        <Gallery />
         <About />
         <Members />
         <Shows />
